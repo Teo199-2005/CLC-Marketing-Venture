@@ -1,0 +1,679 @@
+{% extends "base.html" %}
+
+{% block title %}Home - CLC Marketing Ventures Corp{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section section-with-pattern">
+    <div class="hero-background">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80" alt="Modern furniture manufacturing facility" class="hero-image">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+        <div class="container">
+            <div class="hero-text">
+                <h1 class="hero-title">Over 40 Years of Filipino Furniture Innovation</h1>
+                <p class="hero-subtitle">Leading metal-tube furniture manufacturer serving homes and businesses across the Philippines with five trusted brands and unwavering commitment to quality.</p>
+                <div class="hero-actions">
+                    <a href="#brands" class="btn btn-primary">Explore Our Brands</a>
+                    <a href="{{ url_for('about') }}" class="btn btn-secondary">Discover Our Story</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Enhanced Why Choose CLCMV Section -->
+<section class="why-choose-section-enhanced section section-with-pattern">
+    <div class="why-choose-background">
+        <div class="container">
+            <div class="section-header-enhanced">
+                <div class="header-badge">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="CLC Logo" class="header-logo">
+                    <span class="badge-text">Since 1983</span>
+                </div>
+                <h2 class="section-title-enhanced">Why Choose CLC Marketing Ventures?</h2>
+                <p class="section-subtitle-enhanced">Four decades of innovation, sustainability, and nationwide excellence.</p>
+            </div>
+
+            <div class="why-choose-grid-enhanced">
+                <div class="why-choose-card-enhanced innovation-card">
+                    <div class="card-background-pattern"></div>
+                    <div class="card-content-wrapper">
+                        <div class="why-choose-icon-enhanced">
+                            <div class="icon-circle">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                    <path d="M2 17l10 5 10-5"/>
+                                    <path d="M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="why-choose-content-enhanced">
+                            <h3 class="card-title">Innovation & Technology</h3>
+                            <p class="card-description">State-of-the-art manufacturing processes and cutting-edge design technology ensure superior quality and precision in every piece.</p>
+                            <div class="card-features">
+                                <span class="feature-tag">Advanced Manufacturing</span>
+                                <span class="feature-tag">Precision Engineering</span>
+                                <span class="feature-tag">Quality Control</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-number">01</div>
+                </div>
+
+                <div class="why-choose-card-enhanced esg-card">
+                    <div class="card-background-pattern"></div>
+                    <div class="card-content-wrapper">
+                        <div class="why-choose-icon-enhanced">
+                            <div class="icon-circle">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                                </svg>
+                            </div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="why-choose-content-enhanced">
+                            <h3 class="card-title">ESG Commitment</h3>
+                            <p class="card-description">Leading sustainable furniture manufacturing with environmental responsibility, social impact, and ethical governance at our core.</p>
+                            <div class="card-features">
+                                <span class="feature-tag">Environmental</span>
+                                <span class="feature-tag">Social Impact</span>
+                                <span class="feature-tag">Governance</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-number">02</div>
+                </div>
+
+                <div class="why-choose-card-enhanced reach-card">
+                    <div class="card-background-pattern"></div>
+                    <div class="card-content-wrapper">
+                        <div class="why-choose-icon-enhanced">
+                            <div class="icon-circle">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                                    <path d="M2 12h20"/>
+                                </svg>
+                            </div>
+                            <div class="icon-glow"></div>
+                        </div>
+                        <div class="why-choose-content-enhanced">
+                            <h3 class="card-title">Nationwide Reach</h3>
+                            <p class="card-description">Strategic presence across Luzon, Visayas, and Mindanao with manufacturing facilities and offices serving all of the Philippines.</p>
+                            <div class="card-features">
+                                <span class="feature-tag">3 Major Islands</span>
+                                <span class="feature-tag">Multiple Offices</span>
+                                <span class="feature-tag">Wide Distribution</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-number">03</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Company Vision & Mission -->
+<section id="about" class="vision-mission-section section-with-pattern">
+    <div class="vision-mission-background">
+        <!-- Vision & Mission Two-Column Layout -->
+        <div class="vision-mission-container">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our International Vision</h2>
+                    <p class="section-subtitle">Committed to ESG principles and global excellence since 1983</p>
+                </div>
+
+                <div class="vision-mission-columns">
+                    <!-- Vision Column -->
+                    <div class="vision-column">
+                        <div class="vision-image">
+                            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Global business vision" class="vision-img">
+                        </div>
+                        <div class="vision-content">
+                            <h3>Our Vision</h3>
+                            <p class="vision-statement">To become the internationally preferred manufacturing and distribution furniture company in the Philippines.</p>
+                            <p class="vision-description">We aspire to be recognized globally for our commitment to quality, innovation, and sustainable practices, setting the standard for furniture excellence across international markets.</p>
+                        </div>
+                    </div>
+
+                    <!-- Mission Column -->
+                    <div class="mission-column">
+                        <div class="mission-image">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Business mission and strategy" class="mission-img">
+                        </div>
+                        <div class="mission-content">
+                            <h3>Our Mission</h3>
+                            <p class="mission-statement">We are a furniture provider for every home and business in the Philippines.</p>
+                            <div class="mission-points">
+                                <p>• Specialize in manufacturing metal-based furniture and distribute high quality products</p>
+                                <p>• Continue to innovate with design and technology to satisfy our customers</p>
+                                <p>• Treat our people as partners and adhere to the highest standards of professionalism</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ESG Full-Width Section -->
+        <div class="esg-section">
+            <div class="container">
+                <div class="esg-content">
+                    <div class="esg-image">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Environmental sustainability and ESG commitment" class="esg-img">
+                    </div>
+                    <div class="esg-text">
+                        <h3>ESG Commitment</h3>
+                        <p class="esg-statement">We live by the principles of ESG (Environmental, Social, and Governance).</p>
+                        <p class="esg-description">Our commitment to sustainability drives every aspect of our operations, from responsible sourcing to community engagement and ethical governance practices.</p>
+                        <div class="esg-pillars">
+                            <div class="esg-pillar">
+                                <h4>Environmental</h4>
+                                <p>Sustainable manufacturing and responsible sourcing</p>
+                            </div>
+                            <div class="esg-pillar">
+                                <h4>Social</h4>
+                                <p>Community engagement and employee partnership</p>
+                            </div>
+                            <div class="esg-pillar">
+                                <h4>Governance</h4>
+                                <p>Ethical practices and transparent operations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Achievements -->
+        <div class="achievements-section">
+            <div class="container">
+                <h3>Over 40 Years of Excellence</h3>
+                <div class="achievements-grid">
+                    <div class="achievement-item">
+                        <div class="achievement-number">40+</div>
+                        <div class="achievement-text">Years of Innovation</div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-number">5</div>
+                        <div class="achievement-text">Trusted Brands</div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-number">3</div>
+                        <div class="achievement-text">Major Islands Covered</div>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="achievement-number">100%</div>
+                        <div class="achievement-text">ESG Committed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Our Brands Section -->
+<section id="brands" class="brands-section section-sm section-with-pattern">
+    <div class="container-lg">
+        <div class="section-header">
+            <h2>Our Brands</h2>
+            <p class="section-subtitle">Five long-standing Filipino brands. Competitive solutions for any space.</p>
+        </div>
+
+        <div class="brands-horizontal">
+            <!-- Anthro Office Systems -->
+            <div class="brand-item">
+                <div class="brand-logo">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Anthro Office Systems" class="brand-img">
+                </div>
+                <div class="brand-info">
+                    <h3 class="brand-name">Anthro Office Systems</h3>
+                    <p class="brand-tagline">Workspace Solutions</p>
+                    <p class="brand-desc">Professional workspace architecture built on elegance and flexible design.</p>
+                    <a href="https://clcmv.com.ph/anthro/" class="brand-link" target="_blank" rel="noopener">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Espacio -->
+            <div class="brand-item">
+                <div class="brand-logo">
+                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Espacio" class="brand-img">
+                </div>
+                <div class="brand-info">
+                    <h3 class="brand-name">Espacio</h3>
+                    <p class="brand-tagline">Space-Saving Designs</p>
+                    <p class="brand-desc">Intuitive solutions for limited spaces. Perfect fit for urban living.</p>
+                    <a href="https://clcmv.com.ph/espacio/" class="brand-link" target="_blank" rel="noopener">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Furnicon -->
+            <div class="brand-item">
+                <div class="brand-logo">
+                    <img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Furnicon" class="brand-img">
+                </div>
+                <div class="brand-info">
+                    <h3 class="brand-name">Furnicon</h3>
+                    <p class="brand-tagline">Commercial Furniture</p>
+                    <p class="brand-desc">Reliable and versatile designs for memorable establishments.</p>
+                    <a href="https://clcmv.com.ph/furnicon/" class="brand-link" target="_blank" rel="noopener">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Giant Carrier -->
+            <div class="brand-item">
+                <div class="brand-logo">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Giant Carrier" class="brand-img">
+                </div>
+                <div class="brand-info">
+                    <h3 class="brand-name">Giant Carrier</h3>
+                    <p class="brand-tagline">Family Solutions</p>
+                    <p class="brand-desc">Quality, affordable solutions for practical parenting needs.</p>
+                    <a href="https://clcmv.com.ph/giantcarrier/" class="brand-link" target="_blank" rel="noopener">Learn More</a>
+                </div>
+            </div>
+
+            <!-- Home Suite -->
+            <div class="brand-item">
+                <div class="brand-logo">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Home Suite" class="brand-img">
+                </div>
+                <div class="brand-info">
+                    <h3 class="brand-name">Home Suite</h3>
+                    <p class="brand-tagline">Family Furniture</p>
+                    <p class="brand-desc">Furniture that lasts for generations. Complete Filipino family solutions.</p>
+                    <a href="https://clcmv.com.ph/homesuite/" class="brand-link" target="_blank" rel="noopener">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Product Categories -->
+<section id="products" class="categories-section section-with-pattern">
+    <div class="categories-background">
+        <div class="container">
+            <div class="section-header">
+                <h2>Product Categories</h2>
+                <p class="section-subtitle lead">Comprehensive furniture solutions for every space and need</p>
+            </div>
+
+            <div class="categories-immersive-grid">
+                <div class="category-tile" data-category="beds">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern bedroom with comfortable beds" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Beds</h3>
+                            <p class="category-description">Comfortable sleeping solutions</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-tile" data-category="dining">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Elegant dining room setup" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Dining</h3>
+                            <p class="category-description">Tables and chairs for family meals</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-tile" data-category="sala">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Stylish living room furniture" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Sala</h3>
+                            <p class="category-description">Living room furniture sets</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-tile" data-category="sofa-beds">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Multi-functional sofa bed" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Sofa Beds</h3>
+                            <p class="category-description">Multi-functional seating solutions</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-tile" data-category="accessories">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Home accessories and decor" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Home Accessories</h3>
+                            <p class="category-description">Decorative and functional items</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-tile" data-category="office">
+                    <div class="category-image-full">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Professional office furniture" class="category-bg-img">
+                    </div>
+                    <div class="category-overlay">
+                        <div class="category-content-overlay">
+                            <h3 class="category-title">Office Furniture</h3>
+                            <p class="category-description">Professional workspace solutions</p>
+                            <div class="category-cta">
+                                <span class="cta-text">Explore Collection</span>
+                                <span class="cta-arrow">→</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Our Locations Section -->
+<section id="contact" class="locations-section section-with-pattern">
+    <div class="locations-background">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Nationwide Presence</h2>
+                <p class="section-subtitle lead">Strategic locations across the Philippines to serve you better.</p>
+            </div>
+
+            <div class="locations-split-grid">
+                <div class="location-card-modern">
+                    <div class="location-image-side">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Manila Head Office" class="location-img-side">
+                    </div>
+                    <div class="location-content-side">
+                        <div class="location-badge">Head Office</div>
+                        <h3 class="location-name">Manila</h3>
+                        <address class="location-addr">
+                            116A Don Julio Gregorio<br>
+                            Novaliches<br>
+                            Quezon City, 1116<br>
+                            Metro Manila
+                        </address>
+                        <a href="tel:+63289300252" class="location-phone-btn">
+                            <span class="phone-number">(+63-2) 8930-0252</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="location-card-modern">
+                    <div class="location-image-side">
+                        <img src="https://images.unsplash.com/photo-1571624436279-b272aff752b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cebu Office" class="location-img-side">
+                    </div>
+                    <div class="location-content-side">
+                        <div class="location-badge">Regional Office</div>
+                        <h3 class="location-name">Cebu</h3>
+                        <address class="location-addr">
+                            Brgy. Road, Upper Tingub<br>
+                            Mandaue City, 6014<br>
+                            Cebu, Philippines
+                        </address>
+                        <a href="tel:+63323835875" class="location-phone-btn">
+                            <span class="phone-number">(+63-32) 383-5875</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="location-card-modern">
+                    <div class="location-image-side">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Davao Office" class="location-img-side">
+                    </div>
+                    <div class="location-content-side">
+                        <div class="location-badge">Regional Office</div>
+                        <h3 class="location-name">Davao</h3>
+                        <address class="location-addr">
+                            Unit 107 Erlinda Center<br>
+                            Diversion Road, Sasa<br>
+                            Buhangin District, 8000<br>
+                            Davao City
+                        </address>
+                        <a href="tel:+63822856005" class="location-phone-btn">
+                            <span class="phone-number">(+63-82) 285-6005</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Manufacturing Facility - Full Width Hero -->
+            <div class="manufacturing-hero">
+                <div class="manufacturing-background">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" alt="State-of-the-art manufacturing facility" class="manufacturing-bg-img">
+                    <div class="manufacturing-overlay"></div>
+                </div>
+                <div class="manufacturing-content">
+                    <div class="container">
+                        <div class="manufacturing-info">
+                            <div class="manufacturing-badge">Manufacturing Hub</div>
+                            <h3 class="manufacturing-title">Bulacan Facility</h3>
+                            <div class="manufacturing-location">
+                                <span>Bulacan Province, Philippines</span>
+                            </div>
+                            <p class="manufacturing-description">State-of-the-art metal-tube furniture manufacturing facility serving nationwide distribution.</p>
+
+                            <div class="manufacturing-capabilities">
+                                <div class="capability-item">
+                                    <div class="capability-text">
+                                        <h4>Production</h4>
+                                        <p>Advanced manufacturing processes</p>
+                                    </div>
+                                </div>
+                                <div class="capability-item">
+                                    <div class="capability-text">
+                                        <h4>Quality Control</h4>
+                                        <p>Rigorous testing standards</p>
+                                    </div>
+                                </div>
+                                <div class="capability-item">
+                                    <div class="capability-text">
+                                        <h4>Distribution</h4>
+                                        <p>Nationwide logistics network</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="contact-cta-modern">
+                <div class="cta-content">
+                    <h3>Ready to Connect?</h3>
+                    <p>Get in touch with our team for inquiries, quotes, or partnership opportunities.</p>
+                </div>
+                <div class="contact-buttons-modern">
+       
+                    <a href="mailto:anthrocorpsales@clcmv.com.ph" class="btn btn-secondary">Corporate Sales</a>
+                    <a href="{{ url_for('contact') }}" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+
+<!-- Core Values Section -->
+<section class="core-values-section section-with-pattern">
+    <div class="core-values-background">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80" alt="CLC Team representing our core values" class="core-values-bg-img">
+        <div class="core-values-overlay"></div>
+    </div>
+    <div class="core-values-content">
+        <div class="container">
+            <div class="section-header core-values-header">
+                <h2 class="core-values-title">CORE VALUES</h2>
+            </div>
+
+            <div class="core-values-row">
+                <!-- Passion -->
+                <div class="core-value-floating">
+                    <div class="core-value-letter">P</div>
+                    <div class="core-value-content">
+                        <h3 class="core-value-name">PASSION</h3>
+                        <p class="core-value-description">We are driven by a passion for quality, craftsmanship, and continuous improvement. From product design to customer service, we bring energy and dedication to every step of the process.</p>
+                    </div>
+                </div>
+
+                <!-- Respect -->
+                <div class="core-value-floating">
+                    <div class="core-value-letter">R</div>
+                    <div class="core-value-content">
+                        <h3 class="core-value-name">RESPECT</h3>
+                        <p class="core-value-description">We treat our people, partners, and customers with fairness and dignity. We promote safe, respectful workplaces and foster strong relationships built on trust.</p>
+                    </div>
+                </div>
+
+                <!-- Integrity -->
+                <div class="core-value-floating">
+                    <div class="core-value-letter">I</div>
+                    <div class="core-value-content">
+                        <h3 class="core-value-name">INTEGRITY</h3>
+                        <p class="core-value-description">We uphold the highest ethical standards in our operations, sourcing, and business dealings. We are transparent and accountable in everything we do.</p>
+                    </div>
+                </div>
+
+                <!-- Diversity -->
+                <div class="core-value-floating">
+                    <div class="core-value-letter">D</div>
+                    <div class="core-value-content">
+                        <h3 class="core-value-name">DIVERSITY</h3>
+                        <p class="core-value-description">We embrace diversity in our workforce and supply chains. We believe that different perspectives drive innovation and better solutions for our customers and communities.</p>
+                    </div>
+                </div>
+
+                <!-- Empowerment -->
+                <div class="core-value-floating">
+                    <div class="core-value-letter">E</div>
+                    <div class="core-value-content">
+                        <h3 class="core-value-name">EMPOWERMENT</h3>
+                        <p class="core-value-description">We empower our employees to grow and lead. We empower our communities through responsible manufacturing and trading practices that respect people and the environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- Interactive Maps Section - Above Footer -->
+<section class="maps-footer-section section-with-pattern">
+    <div class="container">
+        <div class="section-header">
+            <h2>Find Us on the Map</h2>
+            <p class="section-subtitle">Visit our offices and manufacturing facility across the Philippines</p>
+        </div>
+
+        <div class="maps-grid">
+            <!-- Manila Office Map -->
+            <div class="map-container glass-card">
+                <div class="map-header">
+                    <h4>Manila Head Office</h4>
+                    <p>116A Don Julio Gregorio, Novaliches, Quezon City, 1116, Metro Manila</p>
+                </div>
+                <div class="map-embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3858.1234567890123!2d121.0123456789!3d14.7123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTTCsDQyJzQ0LjQiTiAxMjHCsDA0JzQ0LjQiRQ!5e0!3m2!1sen!2sph!4v1234567890123!5m2!1sen!2sph"
+                        width="100%"
+                        height="300"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Cebu Office Map -->
+            <div class="map-container glass-card">
+                <div class="map-header">
+                    <h4>Cebu Regional Office</h4>
+                    <p>Brgy. Road, Upper Tingub, Mandaue City, 6014, Cebu, Philippines</p>
+                </div>
+                <div class="map-embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3925.1234567890123!2d123.9123456789!3d10.3123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDE4JzQ0LjQiTiAxMjPCsDU0JzQ0LjQiRQ!5e0!3m2!1sen!2sph!4v1234567890123!5m2!1sen!2sph"
+                        width="100%"
+                        height="300"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Davao Office Map -->
+            <div class="map-container glass-card">
+                <div class="map-header">
+                    <h4>Davao Regional Office</h4>
+                    <p>Unit 107 Erlinda Center, Diversion Road, Sasa, Buhangin District, 8000, Davao City</p>
+                </div>
+                <div class="map-embed">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3967.1234567890123!2d125.6123456789!3d7.0123456789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMDAnNDQuNCJOIDEyNcKwMzYnNDQuNCJF!5e0!3m2!1sen!2sph!4v1234567890123!5m2!1sen!2sph"
+                        width="100%"
+                        height="300"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="section-separator"></div>
+{% endblock %}

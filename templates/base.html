@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CLC Marketing Ventures Corp - Internationally Preferred Furniture Provider{% endblock %}</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="{% block description %}CLC Marketing Ventures Corp - Leading furniture manufacturer in the Philippines since 1983. Five trusted brands: Anthro Office Systems, Espacio, Furnicon, Giant Carrier, Home Suite. ESG-committed, internationally preferred furniture provider.{% endblock %}">
+    <meta name="keywords" content="furniture Philippines, office furniture, home furniture, metal tube furniture, Anthro Office Systems, Espacio, Furnicon, Giant Carrier, Home Suite, ESG furniture, sustainable furniture">
+    <meta name="author" content="CLC Marketing Ventures Corp">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="{% block og_title %}CLC Marketing Ventures Corp - Internationally Preferred Furniture Provider{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Leading furniture manufacturer in the Philippines since 1983. Five trusted brands committed to ESG principles and international excellence.{% endblock %}">
+    <meta property="og:image" content="{{ url_for('static', filename='images/hero-banner.jpg', _external=True) }}">
+    <meta property="og:url" content="{{ request.url }}">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{% block twitter_title %}CLC Marketing Ventures Corp{% endblock %}">
+    <meta name="twitter:description" content="{% block twitter_description %}Internationally preferred furniture provider since 1983{% endblock %}">
+    <meta name="twitter:image" content="{{ url_for('static', filename='images/hero-banner.jpg', _external=True) }}">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo.png') }}">
+    <link rel="apple-touch-icon" href="{{ url_for('static', filename='images/logo.png') }}">
+
+    <!-- Preconnect for Performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "CLC Marketing Ventures Corp",
+        "url": "{{ request.url_root }}",
+        "logo": "{{ url_for('static', filename='images/logo.png', _external=True) }}",
+        "description": "Leading furniture manufacturer in the Philippines since 1983",
+        "foundingDate": "1983",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "114-116A Old Sauyo Road, Barangay Sauyo, Novaliches",
+            "addressLocality": "Quezon City",
+            "postalCode": "1116",
+            "addressCountry": "PH"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+63-2-8930-0252",
+            "contactType": "customer service"
+        },
+        "sameAs": [
+            "https://www.facebook.com/AnthroOfficeSystems",
+            "https://www.facebook.com/EspacioFurniture",
+            "https://www.facebook.com/FurniconPH",
+            "https://www.facebook.com/GiantCarrierPH",
+            "https://www.facebook.com/HomeSuitePH"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="{{ url_for('home') }}" class="nav-logo-link" aria-label="CLC Marketing Ventures - Home">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="CLC Marketing Ventures Logo" class="nav-logo-img">
+                    <div class="nav-logo-text">
+                        <h1>CLC Marketing Ventures</h1>
+                        <span class="nav-tagline">Internationally Preferred Since 1983</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Main Navigation Menu -->
+            <ul class="nav-menu" role="menubar">
+                <li class="nav-item" role="none">
+                    <a href="{{ url_for('home') }}" class="nav-link" role="menuitem" aria-current="{% if request.endpoint == 'home' %}page{% endif %}">Home</a>
+                </li>
+                <li class="nav-item dropdown" role="none">
+                    <a href="#" class="nav-link dropdown-toggle" role="menuitem" aria-haspopup="true" aria-expanded="false" tabindex="0">
+                        Our Brands
+                        <span class="dropdown-arrow" aria-hidden="true">▼</span>
+                    </a>
+                    <ul class="dropdown-menu" role="menu" aria-label="Our Brands submenu">
+                        <li role="none"><a href="https://clcmv.com.ph/homesuite/" class="dropdown-link" role="menuitem" target="_blank" rel="noopener">Home Suite</a></li>
+                        <li role="none"><a href="https://clcmv.com.ph/anthro/" class="dropdown-link" role="menuitem" target="_blank" rel="noopener">Anthro Office Systems</a></li>
+                        <li role="none"><a href="https://clcmv.com.ph/espacio/" class="dropdown-link" role="menuitem" target="_blank" rel="noopener">Espacio</a></li>
+                        <li role="none"><a href="https://clcmv.com.ph/furnicon/" class="dropdown-link" role="menuitem" target="_blank" rel="noopener">Furnicon</a></li>
+                        <li role="none"><a href="https://clcmv.com.ph/giantcarrier/" class="dropdown-link" role="menuitem" target="_blank" rel="noopener">Giant Carrier</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#products" class="nav-link smooth-scroll" role="menuitem" data-section="products">Products</a>
+                </li>
+              
+                <li class="nav-item" role="none">
+                    <a href="#about" class="nav-link smooth-scroll" role="menuitem" data-section="about">About Us</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#contact" class="nav-link smooth-scroll" role="menuitem" data-section="contact">Contact</a>
+                </li>
+                <li class="nav-item nav-cta" role="none">
+                    <a href="{{ url_for('careers') }}" class="nav-link nav-cta-link" role="menuitem">Careers</a>
+                </li>
+            </ul>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-line" aria-hidden="true"></span>
+                <span class="hamburger-line" aria-hidden="true"></span>
+                <span class="hamburger-line" aria-hidden="true"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main-content" class="main-content" role="main">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Horizontal Compact Footer -->
+    <footer class="horizontal-footer">
+        <div class="footer-bg-pattern">
+            <div class="footer-container">
+                <!-- Main Footer Content -->
+                <div class="footer-main-row">
+                    <!-- Company Info -->
+                    <div class="footer-section company-section">
+                        <div class="company-header">
+                            <img src="{{ url_for('static', filename='images/logo.png') }}" alt="CLC Marketing Ventures" class="footer-logo">
+                            <div class="company-text">
+                                <h3>CLC Marketing Ventures Corp.</h3>
+                                <p>Internationally Preferred Since 1983</p>
+                            </div>
+                        </div>
+                        <p class="company-description">Leading manufacturer of metal-tube furniture with over 40 years of excellence, serving Filipino families and expanding globally.</p>
+                        <div class="social-links-compact">
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Instagram</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-divider"></div>
+
+                    <!-- Brands & Links -->
+                    <div class="footer-section links-section">
+                        <div class="links-group">
+                            <h4>Our Brands</h4>
+                            <div class="links-compact">
+                                <a href="https://clcmv.com.ph/anthro/" target="_blank">Anthro</a>
+                                <a href="https://clcmv.com.ph/espacio/" target="_blank">Espacio</a>
+                                <a href="https://clcmv.com.ph/furnicon/" target="_blank">Furnicon</a>
+                                <a href="https://clcmv.com.ph/giantcarrier/" target="_blank">Giant Carrier</a>
+                                <a href="https://clcmv.com.ph/homesuite/" target="_blank">Home Suite</a>
+                            </div>
+                        </div>
+                        <div class="links-group">
+                            <h4>Quick Links</h4>
+                            <div class="links-compact">
+                                <a href="{{ url_for('products') }}">Products</a>
+                                <a href="{{ url_for('about') }}">About</a>
+                                <a href="{{ url_for('careers') }}">Careers</a>
+                                <a href="{{ url_for('contact') }}">Contact</a>
+                                <a href="#">Sustainability</a>
+                                <a href="#">Quality</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="footer-divider"></div>
+
+                    <!-- Contact Info Compact -->
+                    <div class="footer-section contact-section">
+                        <h4>Contact Us</h4>
+                        <div class="contact-compact">
+                            <div class="contact-row">
+                                <strong>Manila:</strong> <a href="tel:+63289300252">(+63-2) 8930-0252</a>
+                                <span class="contact-separator">|</span>
+                                <strong>Cebu:</strong> <a href="tel:+63323835875">(+63-32) 383-5875</a>
+                                <span class="contact-separator">|</span>
+                                <strong>Davao:</strong> <a href="tel:+63822856005">(+63-82) 285-6005</a>
+                            </div>
+                            <div class="contact-row">
+                                <strong>Commercial:</strong> <a href="mailto:clccommercialsales@clcmv.com.ph">clccommercialsales@clcmv.com.ph</a>
+                                <span class="contact-separator">|</span>
+                                <strong>Corporate:</strong> <a href="mailto:anthrocorpsales@clcmv.com.ph">anthrocorpsales@clcmv.com.ph</a>
+                            </div>
+                            <div class="contact-row">
+                                <strong>Mobile:</strong> <a href="tel:+639190665112">(+63) 919-066-5112</a> / <a href="tel:+639190665048">5048</a>
+                                <span class="contact-separator">|</span>
+                                <strong>WhatsApp:</strong> <a href="tel:+639190665106">(+63) 919-066-5106</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom-row">
+                    <div class="certifications-compact">
+                        <span class="cert-badge">ISO 9001</span>
+                        <span class="cert-badge">ESG Compliant</span>
+                        <span class="cert-badge">40+ Years</span>
+                        <span class="cert-badge">Made in PH</span>
+                    </div>
+
+                    <div class="footer-center">
+                        <p>&copy; 2024 CLC Marketing Ventures Corporation. All rights reserved.</p>
+                    </div>
+
+                    <div class="legal-links-compact">
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Widget -->
+    <div class="chat-widget">
+        <!-- Chat Toggle Button -->
+        <div class="chat-toggle" id="chatToggle">
+            <svg class="chat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+            <div class="chat-notification">1</div>
+        </div>
+
+        <!-- Chat Window -->
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="CLC Assistant" class="chat-avatar">
+                    <div class="chat-header-text">
+                        <h4>CLC Assistant</h4>
+                        <span class="chat-status">Online</span>
+                    </div>
+                </div>
+                <button class="chat-minimize" id="chatMinimize">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="5" y1="12" x2="19" y2="12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-avatar">
+                        <img src="{{ url_for('static', filename='images/logo.png') }}" alt="CLC">
+                    </div>
+                    <div class="message-content">
+                        <p>Hello! I'm your CLC Assistant. How can I help you today?</p>
+                        <span class="message-time">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-replies" id="quickReplies">
+                <button class="quick-reply" data-message="What products do you offer?">Products & Catalog</button>
+                <button class="quick-reply" data-message="Get quote">Get Quote</button>
+                <button class="quick-reply" data-message="What is your warranty policy?">Warranty Info</button>
+                <button class="quick-reply" data-message="Where are your offices?">Office Locations</button>
+            </div>
+
+            <div class="chat-input-container">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Type your message...">
+                <button class="chat-send" id="chatSend">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22,2 15,22 11,13 2,9 22,2"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
